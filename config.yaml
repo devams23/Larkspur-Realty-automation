@@ -1,0 +1,48 @@
+# Lead desk configuration.
+# Values only (numbers, times, word lists, file mappings). The order of the steps and
+# the house rules themselves live in code, so editing this file cannot switch a rule off.
+
+input_dir: pack
+output_dir: results
+
+# Files in input_dir that are reference data, not lead sources.
+reference_files:
+  listings: listings.csv
+  agents: agents.csv
+  followups: agent_followups.csv
+
+# Lead sources. Any other data file found in input_dir is read too:
+# its letter comes from a name like "portal_e_xyz.csv", otherwise the next free letter,
+# and a warning goes to the run log.
+#   columns:      exact header -> field, for headers the synonyms below do not cover
+#   date_format:  how to read the date column if it is not ISO 8601
+sources:
+  - { file: portal_a_nestfinder.csv, letter: A }
+  - { file: portal_b_plotpoint.csv,  letter: B, date_format: "%d/%m/%Y" }
+  - { file: portal_c_squarekey.jsonl, letter: C }
+  - { file: portal_d_inbox.txt,      letter: D }
+
+# Text files made of blocks: the line that starts a block, with the block id in group 1.
+text_block_separator: '^===\s*message\s+(\S+)\s*===\s*$'
+
+# Header synonyms -> our field names. Headers are compared lower-cased, with punctuation
+# turned into spaces, so "Budget (Lakh)" is "budget lakh" and "E-mail" is "e mail".
+# Nested JSON keys are joined with dots: {"contact": {"phone": ..}} -> "contact.phone".
+fields:
+  id:             [lead id, id, lead_id, enquiry id, ref, reference]
+  name:           [name, contact, contact.name, full name, customer name, from.name]
+  phone:          [mobile, phone, phone number, mobile number, contact no, contact number, contact.phone, whatsapp]
+  email:          [email, e mail, email id, email address, contact.email, from.email]
+  budget_lakh:    [budget lakh, budget in lakh]
+  budget_text:    [budget, price range, budget range]
+  budget_min_inr: [prefs.budget_inr.min, budget min inr, min budget inr]
+  budget_max_inr: [prefs.budget_inr.max, budget max inr, max budget inr]
+  budget_inr:     [prefs.budget_inr]   # the whole budget object, when it is null
+  bhk:            [bhk, config, configuration, prefs.bhk, bedrooms]
+  localities:     [locality, localities, area, location, prefs.localities]
+  received_at:    [posted at, received at, created at, timestamp, datetime, date time]
+  received_epoch: [ts, epoch, created ts]
+  date:           [date]
+  time:           [time]
+  subject:        [subject]
+  message:        [message, remarks, note, notes, comment, comments, body, enquiry]
