@@ -1,0 +1,26 @@
+listing_id,locality,bhk,carpet_sqft,price_lakh,status,possession
+L101,Baner,2,880,84,available,Ready
+L102,Baner,2,940,92,available,Mar 2027
+L103,Baner,3,1240,135,hold,Ready
+L104,Baner,3,1190,128,sold,Ready
+L105,Aundh,3,1150,118,available,Ready
+L106,Aundh,4,1580,165,available,Jun 2027
+L107,Aundh,2,900,88,sold,Ready
+L108,Kothrud,2,820,72,available,Ready
+L109,Kothrud,2,860,78,available,Ready
+L110,Kothrud,3,1100,110,available,Dec 2026
+L111,Kothrud,1,520,48,available,Ready
+L112,Kothrud,2,830,74,sold,Ready
+L113,Wakad,2,840,79,available,Ready
+L114,Wakad,3,1060,96,available,Ready
+L115,Wakad,3,1120,102,hold,Mar 2027
+L116,Hinjewadi,1,500,52,available,Ready
+L117,Hinjewadi,2,810,68,available,Ready
+L118,Hinjewadi,2,830,71,hold,Ready
+L119,Hinjewadi,3,1090,99,available,Jun 2027
+L120,Hadapsar,2,800,70,available,Ready
+L121,Hadapsar,2,850,76,available,Ready
+L122,Hadapsar,3,1050,92,available,Ready
+L123,Viman Nagar,2,870,98,available,Ready
+L124,Viman Nagar,3,1180,118,available,Ready
+L125,Viman Nagar,3,1130,105,available,Ready

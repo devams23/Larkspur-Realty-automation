@@ -1,0 +1,45 @@
+=== message m1 ===
+From: "Vivek Chauhan" <vivek.chauhan@example.org>
+Date: Tue, 24 Nov 2026 20:30:00 +0530
+Subject: 2 BHK enquiry
+
+Hello, I want to buy a 2 BHK in Wakad around 80 lakhs. Call me on 98765 00122. Thanks
+
+=== message m2 ===
+From: "Lata Menon" <lata.menon@example.com>
+Date: Wed, 25 Nov 2026 07:55:00 +0530
+Subject: Agreement problem
+
+I booked L104 with you in October and the agreement still has the wrong carpet area. Nobody is replying. This is unacceptable.
+
+Lata Menon
++91 98765 00123
+
+=== message m3 ===
+From: "Gaurav Singh" <gaurav.singh@example.com>
+Date: Wed, 25 Nov 2026 13:20:00 +0530
+Subject: L131
+
+hi, price of L131? can you do a discount? also is the title clear, any litigation on the land?
+
+=== message m4 ===
+From: promo@example.biz
+Date: Wed, 25 Nov 2026 21:30:00 +0530
+Subject: Boost your SEO ranking in 7 days!!!
+
+Rank #1 on Google in 7 days. Limited offer. Click here.
+
+=== message m5 ===
+From: "Sneha Patil" <sneha.patil@example.com>
+Date: Thu, 26 Nov 2026 08:15:00 +0530
+Subject: 2 BHK Kothrud
+
+Namaste, mujhe Kothrud mein 2 BHK chahiye, budget 70-80 lakh. Please call karein.
+
+=== message m6 ===
+From: "Anika Rao" <anika.rao@example.com>
+Date: Thu, 26 Nov 2026 09:45:00 +0530
+Subject: Re: Baner enquiry
+
+Following up on my Baner enquiry. Still looking.
+
