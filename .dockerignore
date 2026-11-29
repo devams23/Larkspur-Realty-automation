@@ -1,0 +1,7 @@
+.venv
+.git
+.claude
+results
+pack
+*.pdf
+__pycache__
