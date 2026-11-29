@@ -1,0 +1,42 @@
+# How I used AI on this assignment
+
+*Running log, written as I go. I will tighten it into final form before submitting.*
+
+## Tool and setup
+- Claude Code (Opus) in the terminal, in a git worktree so its edits stay isolated.
+- Context given: the assignment PDF and `pack/`. Two standing rules I set for it:
+  explain in simple words with worked examples (I learn the reasoning, not just the answer),
+  and no AI attribution lines in commit messages.
+
+## How we split the work
+- **I decided; it challenged.** It read the brief and the pack first and listed the traps,
+  but the decisions (rules-only core, plain Python over n8n, what to ask Agent Space) were mine to make.
+- **Expected answers (the scorer's referee) started by hand.** I worked leads myself first
+  (NF-1002, NF-1006, SK-7704/05, m5), then let it draft the rest for me to check,
+  because if the AI writes the answers *and* the code, the scorer only checks the AI against itself.
+  Each expected lead records who wrote it (`_by`).
+- **Config holds values, code holds rules.** I asked for a YAML config for timings and limits.
+  We agreed that word lists, times and file mappings go in `config.yaml`,
+  but the step order (for example "decide whether a bot may reply before picking listings") stays in code,
+  so nobody can switch off a house rule by editing a file.
+
+## Prompts and moments that mattered
+- *"I think we are not answering their actual question"* (NF-1002 asks about L112, which is sold).
+  This became a rule: answer from our own data. Say "not available at the moment",
+  never "sold" or "on hold", because both imply other buyers, which the house rules forbid.
+- *"Is the LLM mandatory?"* No. The brief requires a no-API-key path,
+  and the free text turned out to be a closed domain (7 localities, known listing ids, keyword intents),
+  so regexes and a dictionary handle it and fail safe to review.
+
+## What it got wrong, and how it was caught
+1. **My own expected answers.** I wrote `duplicate_of: B:r2` for NF-1006 (it is B:r1),
+   and suggested listings for the broker leads SK-7704/05 (they must go to review, no reply).
+   It caught both. The lesson: decide *whether* a bot may reply before choosing listings.
+2. **Library versions from memory.** It pinned PyYAML 6.0.2 / pytest 8.3.4.
+   6.0.2 had no build for Python 3.14 and failed to install.
+   When I asked "is this the latest?", it checked the package index (6.0.4 / 9.2.0) and upgraded.
+3. **A wrong test expectation.** A reader test expected a new file to get letter E,
+   but files get letters in name order, so it was F. The code was right and the test was wrong.
+   Caught by running the tests.
+4. **A gap found by a test.** The "no column is silently dropped" test failed on SquareKey SK-7703,
+   whose whole `budget_inr` is `null`. It was added to the field map rather than ignored.
