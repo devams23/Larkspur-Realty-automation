@@ -40,3 +40,14 @@
    Caught by running the tests.
 4. **A gap found by a test.** The "no column is silently dropped" test failed on SquareKey SK-7703,
    whose whole `budget_inr` is `null`. It was added to the field map rather than ignored.
+5. **A config typo that broke loading.** It put the spam phrase `rank #1` in `config.yaml` unquoted;
+   in YAML a space then `#` starts a comment, so the whole file failed to parse. Caught on the first run.
+   Fixed by quoting it. Lesson for anyone editing the config: quote phrases with `#` or `:` in them.
+
+## Design choices worth noting
+- **Flags can only be added, never removed.** Each check (opt-out, escalation, spam, test entry,
+  unknown listing, an agent already working the number) only appends a reason.
+  So if a model is ever added, it can make a lead *more* careful, never talk it out of review.
+- **Keywords match whole words.** "stop" matches "please stop", not "bus stops".
+- **Names "fit" by first name, plus a surname prefix.** "Dev M" fits "Dev Malhotra"; "Sunil (broker)"
+  does not fit "Meena Pillai", so the shared broker number sends both to review instead of merging them.
