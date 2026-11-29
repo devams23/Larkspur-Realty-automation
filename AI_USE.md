@@ -43,6 +43,17 @@
 5. **A config typo that broke loading.** It put the spam phrase `rank #1` in `config.yaml` unquoted;
    in YAML a space then `#` starts a comment, so the whole file failed to parse. Caught on the first run.
    Fixed by quoting it. Lesson for anyone editing the config: quote phrases with `#` or `:` in them.
+6. **A perfect first score was treated as suspicious, not as success.** 145/145 on the first full run
+   could just mean the code and the answers share a blind spot. So I read every draft and the
+   6 leads that are not scored by eye before trusting it (e.g. NF-1002 really says "L112 is not available
+   at the moment" and offers L108).
+
+## Facts checked, not recalled
+- **Model prices for the cost estimate** came from Anthropic's current pricing reference
+  (Haiku 5.5: $0.10 / $0.50 per million input/output tokens), not from the AI's memory.
+  Item 2 showed that remembered versions go stale. Prices go stale too.
+- **The "0.2 s per 1,000 leads" figure is measured**: a script copied the pack, grew it to 1,002 leads
+  and timed a full run. It is not a guess.
 
 ## Design choices worth noting
 - **Flags can only be added, never removed.** Each check (opt-out, escalation, spam, test entry,
