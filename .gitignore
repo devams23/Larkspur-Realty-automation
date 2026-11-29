@@ -3,3 +3,4 @@ __pycache__/
 .env
 *.pdf
 results/run_log.jsonl.tmp
+.claude/
