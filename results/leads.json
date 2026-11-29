@@ -1,0 +1,1002 @@
+[
+  {
+    "lead_id": "A:NF-1001",
+    "source_portal": "A",
+    "received_at": "2026-11-23T09:12:00+05:30",
+    "name": "Anika Rao",
+    "phone_e164": "+919876500101",
+    "email": "anika.rao@example.com",
+    "budget_min_inr": 8500000,
+    "budget_max_inr": 8500000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Baner"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [
+      "L101"
+    ],
+    "reply_draft": "Hi Anika,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L101: 2 BHK in Baner, 880 sq ft, ₹84 lakh, possession Ready\n\nNeha, Larkspur Realty",
+    "reply_send_at": "2026-11-23T09:17:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 1
+  },
+  {
+    "lead_id": "B:r1",
+    "source_portal": "B",
+    "received_at": "2026-11-23T09:40:00+05:30",
+    "name": "Dev Malhotra",
+    "phone_e164": "+919876500106",
+    "email": "dev.m@example.com",
+    "budget_min_inr": 7000000,
+    "budget_max_inr": 8000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Hadapsar"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [
+      "L120",
+      "L121"
+    ],
+    "reply_draft": "Hi Dev,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L120: 2 BHK in Hadapsar, 800 sq ft, ₹70 lakh, possession Ready\n- L121: 2 BHK in Hadapsar, 850 sq ft, ₹76 lakh, possession Ready\n\nVikram, Larkspur Realty",
+    "reply_send_at": "2026-11-23T09:45:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 1
+  },
+  {
+    "lead_id": "A:NF-1002",
+    "source_portal": "A",
+    "received_at": "2026-11-23T10:05:00+05:30",
+    "name": "Sanjay Kulkarni",
+    "phone_e164": "+919876500102",
+    "email": null,
+    "budget_min_inr": 6000000,
+    "budget_max_inr": 7500000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Kothrud"
+    ],
+    "listings_mentioned": [
+      "L112"
+    ],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [
+      "L108"
+    ],
+    "reply_draft": "Hi Sanjay,\n\nThank you for your enquiry with Larkspur Realty.\nL112 is not available at the moment.\nHere are homes that match what you asked for:\n- L108: 2 BHK in Kothrud, 820 sq ft, ₹72 lakh, possession Ready\n\nNeha, Larkspur Realty",
+    "reply_send_at": "2026-11-23T10:10:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 2
+  },
+  {
+    "lead_id": "B:r2",
+    "source_portal": "B",
+    "received_at": "2026-11-23T11:15:00+05:30",
+    "name": "Pooja Iyer",
+    "phone_e164": "+919876500111",
+    "email": "pooja.iyer@example.com",
+    "budget_min_inr": 12000000,
+    "budget_max_inr": 12000000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Baner"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [],
+    "reply_draft": "Hi Pooja,\n\nThank you for your enquiry with Larkspur Realty.\nWe will share options that match what you are looking for soon.\n\nNeha, Larkspur Realty",
+    "reply_send_at": "2026-11-23T11:20:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 2
+  },
+  {
+    "lead_id": "A:NF-1003",
+    "source_portal": "A",
+    "received_at": "2026-11-23T12:30:00+05:30",
+    "name": "Riya Mehta",
+    "phone_e164": "+919876500103",
+    "email": "riya.mehta@example.com",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Wakad"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [
+      "L114"
+    ],
+    "reply_draft": "Hi Riya,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L114: 3 BHK in Wakad, 1060 sq ft, ₹96 lakh, possession Ready\nWhat budget do you have in mind?\n\nNeha, Larkspur Realty",
+    "reply_send_at": "2026-11-23T12:35:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 3
+  },
+  {
+    "lead_id": "A:NF-1004",
+    "source_portal": "A",
+    "received_at": "2026-11-23T14:20:00+05:30",
+    "name": "Karan Bhatia",
+    "phone_e164": "+919876500104",
+    "email": null,
+    "budget_min_inr": 11000000,
+    "budget_max_inr": 11000000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Viman Nagar"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [
+      "L125"
+    ],
+    "reply_draft": "Hi Karan,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L125: 3 BHK in Viman Nagar, 1130 sq ft, ₹105 lakh, possession Ready\n\nVikram, Larkspur Realty",
+    "reply_send_at": "2026-11-23T14:25:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [
+      "email 'karan.bhatia@example' is not a usable address, left empty"
+    ],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 4
+  },
+  {
+    "lead_id": "B:r3",
+    "source_portal": "B",
+    "received_at": "2026-11-23T16:05:00+05:30",
+    "name": "Mohit Sharma",
+    "phone_e164": "+919876500112",
+    "email": null,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Kothrud"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [
+      "L108",
+      "L109"
+    ],
+    "reply_draft": "Hi Mohit,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L108: 2 BHK in Kothrud, 820 sq ft, ₹72 lakh, possession Ready\n- L109: 2 BHK in Kothrud, 860 sq ft, ₹78 lakh, possession Ready\nWhat budget do you have in mind?\n\nNeha, Larkspur Realty",
+    "reply_send_at": "2026-11-23T16:10:00+05:30",
+    "followups": [
+      "2026-11-26T10:00:00+05:30",
+      "2026-11-30T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 3
+  },
+  {
+    "lead_id": "A:NF-1005",
+    "source_portal": "A",
+    "received_at": "2026-11-23T19:55:00+05:30",
+    "name": "Fatima Khan",
+    "phone_e164": "+919876500105",
+    "email": "fatima.khan@example.com",
+    "budget_min_inr": 9000000,
+    "budget_max_inr": 11000000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Aundh"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": true,
+    "assigned_agent_id": null,
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [
+      "opt-out: lead wrote 'stop'"
+    ],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 5
+  },
+  {
+    "lead_id": "A:NF-1006",
+    "source_portal": "A",
+    "received_at": "2026-11-24T08:30:00+05:30",
+    "name": "Dev Malhotra",
+    "phone_e164": "+919876500106",
+    "email": "dev.m@example.com",
+    "budget_min_inr": 7500000,
+    "budget_max_inr": 7500000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Hadapsar"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": "B:r1",
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 6
+  },
+  {
+    "lead_id": "B:r4",
+    "source_portal": "B",
+    "received_at": "2026-11-24T09:10:00+05:30",
+    "name": "Neha Kapoor",
+    "phone_e164": "+919876500113",
+    "email": "neha.k@example.com",
+    "budget_min_inr": 9500000,
+    "budget_max_inr": 9500000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Wakad"
+    ],
+    "listings_mentioned": [
+      "L114"
+    ],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "agent A03 is already working this number (last contact 2026-11-22, 'site visit offered')"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A03",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 4
+  },
+  {
+    "lead_id": "A:NF-1007",
+    "source_portal": "A",
+    "received_at": "2026-11-24T11:00:00+05:30",
+    "name": "test test",
+    "phone_e164": "+919999999999",
+    "email": "test@test.com",
+    "budget_min_inr": 1000000,
+    "budget_max_inr": 1000000,
+    "bhk": [
+      1
+    ],
+    "localities": [
+      "Baner"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "looks like a test entry: 'test'"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A02",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 7
+  },
+  {
+    "lead_id": "A:NF-1008",
+    "source_portal": "A",
+    "received_at": "2026-11-24T12:15:00+05:30",
+    "name": "Ishita Joshi",
+    "phone_e164": "+919876500108",
+    "email": "ishita.joshi@example.com",
+    "budget_min_inr": 12000000,
+    "budget_max_inr": 15000000,
+    "bhk": [
+      4
+    ],
+    "localities": [
+      "Aundh"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "needs a person: mentions 'loan'"
+    ],
+    "escalate_to_human": true,
+    "opt_out": false,
+    "assigned_agent_id": "A02",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 8
+  },
+  {
+    "lead_id": "D:m1",
+    "source_portal": "D",
+    "received_at": "2026-11-24T20:30:00+05:30",
+    "name": "Vivek Chauhan",
+    "phone_e164": "+919876500122",
+    "email": "vivek.chauhan@example.org",
+    "budget_min_inr": 8000000,
+    "budget_max_inr": 8000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Wakad"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A03",
+    "listings_suggested": [
+      "L113"
+    ],
+    "reply_draft": "Hi Vivek,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L113: 2 BHK in Wakad, 840 sq ft, ₹79 lakh, possession Ready\n\nRohan, Larkspur Realty",
+    "reply_send_at": "2026-11-24T20:35:00+05:30",
+    "followups": [
+      "2026-11-27T10:00:00+05:30",
+      "2026-12-01T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 1
+  },
+  {
+    "lead_id": "A:NF-1009",
+    "source_portal": "A",
+    "received_at": "2026-11-24T22:40:00+05:30",
+    "name": "Tushar Pawar",
+    "phone_e164": "+919876500109",
+    "email": "tushar.pawar@example.com",
+    "budget_min_inr": 5500000,
+    "budget_max_inr": 5500000,
+    "bhk": [
+      1
+    ],
+    "localities": [
+      "Hinjewadi"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A03",
+    "listings_suggested": [
+      "L116"
+    ],
+    "reply_draft": "Hi Tushar,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L116: 1 BHK in Hinjewadi, 500 sq ft, ₹52 lakh, possession Ready\n\nRohan, Larkspur Realty",
+    "reply_send_at": "2026-11-25T08:00:00+05:30",
+    "followups": [
+      "2026-11-28T10:00:00+05:30",
+      "2026-12-02T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_a_nestfinder.csv",
+    "source_position": 9
+  },
+  {
+    "lead_id": "D:m2",
+    "source_portal": "D",
+    "received_at": "2026-11-25T07:55:00+05:30",
+    "name": "Lata Menon",
+    "phone_e164": "+919876500123",
+    "email": "lata.menon@example.com",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [],
+    "localities": [],
+    "listings_mentioned": [
+      "L104"
+    ],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "needs a person: mentions 'agreement'"
+    ],
+    "escalate_to_human": true,
+    "opt_out": false,
+    "assigned_agent_id": null,
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 2
+  },
+  {
+    "lead_id": "C:SK-7701",
+    "source_portal": "C",
+    "received_at": "2026-11-25T09:00:00+05:30",
+    "name": "Dev M",
+    "phone_e164": "+919876500106",
+    "email": null,
+    "budget_min_inr": 7000000,
+    "budget_max_inr": 8000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Hadapsar"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": "B:r1",
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 1
+  },
+  {
+    "lead_id": "B:r6",
+    "source_portal": "B",
+    "received_at": "2026-11-25T10:20:00+05:30",
+    "name": "Sunita Reddy",
+    "phone_e164": "+919876500115",
+    "email": "sunita.reddy@example.com",
+    "budget_min_inr": 10000000,
+    "budget_max_inr": 13000000,
+    "bhk": [
+      4
+    ],
+    "localities": [
+      "Aundh"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "phone and email columns are swapped in the source row"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A02",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 6
+  },
+  {
+    "lead_id": "C:SK-7702",
+    "source_portal": "C",
+    "received_at": "2026-11-25T11:10:00+05:30",
+    "name": "Ananya Gupta",
+    "phone_e164": "+919876500118",
+    "email": "ananya.g@example.com",
+    "budget_min_inr": 8000000,
+    "budget_max_inr": 10000000,
+    "bhk": [
+      2,
+      3
+    ],
+    "localities": [
+      "Baner",
+      "Aundh"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A02",
+    "listings_suggested": [
+      "L101",
+      "L102"
+    ],
+    "reply_draft": "Hi Ananya,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L101: 2 BHK in Baner, 880 sq ft, ₹84 lakh, possession Ready\n- L102: 2 BHK in Baner, 940 sq ft, ₹92 lakh, possession Mar 2027\n\nMeera, Larkspur Realty",
+    "reply_send_at": "2026-11-25T11:15:00+05:30",
+    "followups": [
+      "2026-11-28T10:00:00+05:30",
+      "2026-12-02T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 2
+  },
+  {
+    "lead_id": "C:SK-7703",
+    "source_portal": "C",
+    "received_at": "2026-11-25T12:40:00+05:30",
+    "name": "Siddharth Rane",
+    "phone_e164": "+919876500119",
+    "email": null,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [
+      1
+    ],
+    "localities": [
+      "Hinjewadi"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A03",
+    "listings_suggested": [
+      "L116"
+    ],
+    "reply_draft": "Hi Siddharth,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L116: 1 BHK in Hinjewadi, 500 sq ft, ₹52 lakh, possession Ready\nWhat budget do you have in mind?\n\nRohan, Larkspur Realty",
+    "reply_send_at": "2026-11-25T12:45:00+05:30",
+    "followups": [
+      "2026-11-28T10:00:00+05:30",
+      "2026-12-02T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 3
+  },
+  {
+    "lead_id": "D:m3",
+    "source_portal": "D",
+    "received_at": "2026-11-25T13:20:00+05:30",
+    "name": "Gaurav Singh",
+    "phone_e164": null,
+    "email": "gaurav.singh@example.com",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [],
+    "localities": [],
+    "listings_mentioned": [
+      "L131"
+    ],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "needs a person: mentions 'title'",
+      "mentions listing L131, which is not on our sheet"
+    ],
+    "escalate_to_human": true,
+    "opt_out": false,
+    "assigned_agent_id": null,
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 3
+  },
+  {
+    "lead_id": "B:r7",
+    "source_portal": "B",
+    "received_at": "2026-11-25T14:45:00+05:30",
+    "name": "Amit Desai",
+    "phone_e164": "+919876500116",
+    "email": "amit.desai@example.com",
+    "budget_min_inr": 7000000,
+    "budget_max_inr": 7000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Hadapsar"
+    ],
+    "listings_mentioned": [
+      "L121"
+    ],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "phone and email columns are swapped in the source row"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 7
+  },
+  {
+    "lead_id": "C:SK-7704",
+    "source_portal": "C",
+    "received_at": "2026-11-25T15:00:00+05:30",
+    "name": "Sunil (broker)",
+    "phone_e164": "+919876500120",
+    "email": null,
+    "budget_min_inr": 10000000,
+    "budget_max_inr": 10000000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Wakad"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "contact +919876500120 is shared by different people (Sunil (broker) / Meena Pillai)"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A03",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 4
+  },
+  {
+    "lead_id": "C:SK-7705",
+    "source_portal": "C",
+    "received_at": "2026-11-25T15:20:00+05:30",
+    "name": "Meena Pillai",
+    "phone_e164": "+919876500120",
+    "email": null,
+    "budget_min_inr": 9000000,
+    "budget_max_inr": 9000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Baner"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "contact +919876500120 is shared by different people (Sunil (broker) / Meena Pillai)"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A02",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 5
+  },
+  {
+    "lead_id": "C:SK-7706",
+    "source_portal": "C",
+    "received_at": "2026-11-25T17:45:00+05:30",
+    "name": "Rohit Jadhav",
+    "phone_e164": null,
+    "email": "rohit.j@example.com",
+    "budget_min_inr": 6500000,
+    "budget_max_inr": 7500000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Kothrud"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "phone '98765' does not come to 10 digits"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A04",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 6
+  },
+  {
+    "lead_id": "D:m4",
+    "source_portal": "D",
+    "received_at": "2026-11-25T21:30:00+05:30",
+    "name": null,
+    "phone_e164": null,
+    "email": "promo@example.biz",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [],
+    "localities": [],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "looks like spam: 'seo'"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": null,
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 4
+  },
+  {
+    "lead_id": "D:m5",
+    "source_portal": "D",
+    "received_at": "2026-11-26T08:15:00+05:30",
+    "name": "Sneha Patil",
+    "phone_e164": null,
+    "email": "sneha.patil@example.com",
+    "budget_min_inr": 7000000,
+    "budget_max_inr": 8000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Kothrud"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A04",
+    "listings_suggested": [
+      "L108",
+      "L109"
+    ],
+    "reply_draft": "Hi Sneha,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L108: 2 BHK in Kothrud, 820 sq ft, ₹72 lakh, possession Ready\n- L109: 2 BHK in Kothrud, 860 sq ft, ₹78 lakh, possession Ready\n\nSana, Larkspur Realty",
+    "reply_send_at": "2026-11-26T08:20:00+05:30",
+    "followups": [
+      "2026-11-29T10:00:00+05:30",
+      "2026-12-03T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 5
+  },
+  {
+    "lead_id": "C:SK-7707",
+    "source_portal": "C",
+    "received_at": "2026-11-26T08:50:00+05:30",
+    "name": "Zoya Ansari",
+    "phone_e164": "+919876500121",
+    "email": "zoya.a@example.com",
+    "budget_min_inr": null,
+    "budget_max_inr": 11000000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Viman Nagar"
+    ],
+    "listings_mentioned": [
+      "L125"
+    ],
+    "duplicate_of": null,
+    "needs_review": false,
+    "review_reasons": [],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [
+      "L125"
+    ],
+    "reply_draft": "Hi Zoya,\n\nThank you for your enquiry with Larkspur Realty.\nHere are homes that match what you asked for:\n- L125: 3 BHK in Viman Nagar, 1130 sq ft, ₹105 lakh, possession Ready\n\nVikram, Larkspur Realty",
+    "reply_send_at": "2026-11-26T08:55:00+05:30",
+    "followups": [
+      "2026-11-29T10:00:00+05:30",
+      "2026-12-03T10:00:00+05:30"
+    ],
+    "data_notes": [],
+    "source_file": "portal_c_squarekey.jsonl",
+    "source_position": 7
+  },
+  {
+    "lead_id": "B:r8",
+    "source_portal": "B",
+    "received_at": "2026-11-26T09:05:00+05:30",
+    "name": "Kavita Nair",
+    "phone_e164": "+919876500117",
+    "email": "kavita.nair@example.com",
+    "budget_min_inr": 8500000,
+    "budget_max_inr": 9500000,
+    "bhk": [
+      3
+    ],
+    "localities": [
+      "Viman Nagar"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "phone and email columns are swapped in the source row"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A05",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 8
+  },
+  {
+    "lead_id": "D:m6",
+    "source_portal": "D",
+    "received_at": "2026-11-26T09:45:00+05:30",
+    "name": "Anika Rao",
+    "phone_e164": null,
+    "email": "anika.rao@example.com",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "bhk": [],
+    "localities": [
+      "Baner"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": "A:NF-1001",
+    "needs_review": true,
+    "review_reasons": [
+      "duplicate of A:NF-1001, but its agent A01 is on leave on 2026-11-26"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A01",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_d_inbox.txt",
+    "source_position": 6
+  },
+  {
+    "lead_id": "B:r5",
+    "source_portal": "B",
+    "received_at": null,
+    "name": "Rahul Verma",
+    "phone_e164": "+919876500114",
+    "email": "rahul.v@example.com",
+    "budget_min_inr": 8000000,
+    "budget_max_inr": 9000000,
+    "bhk": [
+      2
+    ],
+    "localities": [
+      "Hinjewadi"
+    ],
+    "listings_mentioned": [],
+    "duplicate_of": null,
+    "needs_review": true,
+    "review_reasons": [
+      "date '31/02/2026 12:00' does not exist or cannot be read"
+    ],
+    "escalate_to_human": false,
+    "opt_out": false,
+    "assigned_agent_id": "A06",
+    "listings_suggested": [],
+    "reply_draft": null,
+    "reply_send_at": null,
+    "followups": [],
+    "data_notes": [],
+    "source_file": "portal_b_plotpoint.csv",
+    "source_position": 5
+  }
+]

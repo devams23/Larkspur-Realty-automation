@@ -1,0 +1,24 @@
+{
+  "input_dir": "pack",
+  "counts": {
+    "leads": 30,
+    "replies drafted": 13,
+    "needs review": 14,
+    "escalated": 3,
+    "opted out": 1,
+    "duplicates": 3
+  },
+  "new_leads_per_agent": {
+    "A01": 5,
+    "A02": 5,
+    "A03": 5,
+    "A04": 2,
+    "A05": 5,
+    "A06": 1,
+    "A07": 0,
+    "A08": 0
+  },
+  "problems": [],
+  "model_calls": 0,
+  "cost_usd": 0.0
+}
