@@ -22,6 +22,21 @@ sources:
   - { file: portal_c_squarekey.jsonl, letter: C }
   - { file: portal_d_inbox.txt,      letter: D }
 
+timezone_offset: "+05:30"     # every time we write is in IST
+
+# Our locality names and the other ways people write them (data_dictionary.md).
+localities:
+  Baner: [Baner Road]
+  Aundh: []
+  Kothrud: [Karve Nagar, Kothrud / Karve Nagar]
+  Wakad: []
+  Hinjewadi: [Hinjawadi, Hinjewadi IT Park]
+  Hadapsar: [Magarpatta Road]
+  Viman Nagar: [Vimannagar]
+
+name_titles: [Mr, Mrs, Ms, Miss, Dr]
+lakh_column_crore_below: 5    # in a "lakh" column, a value below this was typed in crore
+
 # Text files made of blocks: the line that starts a block, with the block id in group 1.
 text_block_separator: '^===\s*message\s+(\S+)\s*===\s*$'
 
