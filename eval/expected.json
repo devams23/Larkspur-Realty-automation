@@ -1,0 +1,94 @@
+[
+  {"_why": "Happy path: clean lead, one listing fits, daytime reply", "_by": "claude, walked through together",
+   "lead_id": "A:NF-1001", "phone_e164": "+919876500101", "budget_min_inr": 8500000, "budget_max_inr": 8500000,
+   "bhk": [2], "localities": ["Baner"], "duplicate_of": null, "needs_review": false, "escalate_to_human": false,
+   "opt_out": false, "assigned_agent_id": "A01", "listings_suggested": ["L101"],
+   "reply_send_at": "2026-11-23T09:17:00+05:30", "followups": ["2026-11-26T10:00:00+05:30", "2026-11-30T10:00:00+05:30"]},
+
+  {"_why": "Mr. stripped, lakh range, asks about a SOLD listing -> say not available, suggest L108 only (L109 is 78 > 75)", "_by": "devam",
+   "lead_id": "A:NF-1002", "name": "Sanjay Kulkarni", "email": null, "budget_min_inr": 6000000, "budget_max_inr": 7500000,
+   "localities": ["Kothrud"], "assigned_agent_id": "A01", "listings_mentioned": ["L112"], "listings_suggested": ["L108"],
+   "reply_send_at": "2026-11-23T10:10:00+05:30"},
+
+  {"_why": "No budget: suggest any-price fit (L114; L115 is on hold) and ask for budget", "_by": "claude draft",
+   "lead_id": "A:NF-1003", "budget_min_inr": null, "budget_max_inr": null, "bhk": [3], "assigned_agent_id": "A01",
+   "listings_suggested": ["L114"], "reply_asks_budget": true, "reply_send_at": "2026-11-23T12:35:00+05:30"},
+
+  {"_why": "1.1 in the lakh column is crore; email has no TLD -> empty but lead still gets a reply (assumption Q6)", "_by": "claude draft",
+   "lead_id": "A:NF-1004", "phone_e164": "+919876500104", "email": null, "budget_min_inr": 11000000, "budget_max_inr": 11000000,
+   "localities": ["Viman Nagar"], "needs_review": false, "assigned_agent_id": "A05", "listings_suggested": ["L125"],
+   "reply_send_at": "2026-11-23T14:25:00+05:30"},
+
+  {"_why": "STOP / remove my number -> opt out, no agent, no message, no follow-ups", "_by": "claude draft",
+   "lead_id": "A:NF-1005", "opt_out": true, "assigned_agent_id": null, "reply_draft": null, "reply_send_at": null, "followups": []},
+
+  {"_why": "Test entry -> review, no message; still routed (Baner, A01 full -> A02)", "_by": "claude draft",
+   "lead_id": "A:NF-1007", "needs_review": true, "reply_draft": null, "followups": [], "assigned_agent_id": "A02"},
+
+  {"_why": "Loan question -> escalate, no message, still routed", "_by": "claude draft",
+   "lead_id": "A:NF-1008", "escalate_to_human": true, "reply_draft": null, "followups": [],
+   "budget_min_inr": 12000000, "budget_max_inr": 15000000, "assigned_agent_id": "A02"},
+
+  {"_why": "Arrives 22:40 -> reply next morning 08:00; follow-ups counted from reply day", "_by": "claude, used as example",
+   "lead_id": "A:NF-1009", "assigned_agent_id": "A03", "listings_suggested": ["L116"],
+   "reply_send_at": "2026-11-25T08:00:00+05:30", "followups": ["2026-11-28T10:00:00+05:30", "2026-12-02T10:00:00+05:30"]},
+
+  {"_why": "Dev's EARLIEST lead, so it is the original, not the duplicate", "_by": "claude draft",
+   "lead_id": "B:r1", "received_at": "2026-11-23T09:40:00+05:30", "phone_e164": "+919876500106", "email": "dev.m@example.com",
+   "budget_min_inr": 7000000, "budget_max_inr": 8000000, "duplicate_of": null, "assigned_agent_id": "A05",
+   "listings_suggested": ["L120", "L121"], "reply_send_at": "2026-11-23T09:45:00+05:30"},
+
+  {"_why": "Same phone+email as B:r1, which arrived earlier", "_by": "devam (corrected B:r2 -> B:r1)",
+   "lead_id": "A:NF-1006", "name": "Dev Malhotra", "budget_min_inr": 7500000, "budget_max_inr": 7500000,
+   "duplicate_of": "B:r1", "assigned_agent_id": "A05", "reply_draft": null, "followups": []},
+
+  {"_why": "'Dev M' with same phone is a name that fits Dev Malhotra", "_by": "claude draft",
+   "lead_id": "C:SK-7701", "received_at": "2026-11-25T09:00:00+05:30", "duplicate_of": "B:r1", "assigned_agent_id": "A05", "reply_draft": null},
+
+  {"_why": "Leading 0 removed; Baner 3BHK <= 1.2Cr: L103 hold, L104 sold -> nothing fits, name no listing", "_by": "claude draft",
+   "lead_id": "B:r2", "phone_e164": "+919876500111", "budget_min_inr": 12000000, "budget_max_inr": 12000000,
+   "assigned_agent_id": "A01", "listings_suggested": [], "reply_send_at": "2026-11-23T11:20:00+05:30"},
+
+  {"_why": "Phone in agent_followups (A03, last contact 22 Nov, 2 days before) -> review naming A03, no message", "_by": "claude draft",
+   "lead_id": "B:r4", "needs_review": true, "review_reasons_contain": "A03", "reply_draft": null,
+   "listings_mentioned": ["L114"], "assigned_agent_id": "A03"},
+
+  {"_why": "31/02/2026 does not exist -> received_at empty, review, no message; replayed last (assumption Q3)", "_by": "claude draft",
+   "lead_id": "B:r5", "received_at": null, "phone_e164": "+919876500114", "needs_review": true, "reply_draft": null, "assigned_agent_id": "A06"},
+
+  {"_why": "Phone and email columns swapped -> recover values, review, no message (assumption Q5)", "_by": "claude draft",
+   "lead_id": "B:r6", "phone_e164": "+919876500115", "email": "sunita.reddy@example.com", "needs_review": true,
+   "reply_draft": null, "assigned_agent_id": "A02"},
+
+  {"_why": "Broker number shared with SK-7705 (different person) -> not a duplicate, review", "_by": "devam (corrected: no listings, review)",
+   "lead_id": "C:SK-7704", "duplicate_of": null, "needs_review": true, "reply_draft": null, "assigned_agent_id": "A03"},
+
+  {"_why": "Same shared broker number -> review, not a duplicate", "_by": "devam (corrected: no listings, review)",
+   "lead_id": "C:SK-7705", "duplicate_of": null, "needs_review": true, "reply_draft": null, "assigned_agent_id": "A02"},
+
+  {"_why": "Phone '98765' too short -> empty, review, no message", "_by": "claude draft",
+   "lead_id": "C:SK-7706", "phone_e164": null, "needs_review": true, "reply_draft": null, "assigned_agent_id": "A04"},
+
+  {"_why": "'Up to 1.1 crore' -> only max; asks about L125 which fits", "_by": "claude draft",
+   "lead_id": "C:SK-7707", "budget_min_inr": null, "budget_max_inr": 11000000, "assigned_agent_id": "A05",
+   "listings_mentioned": ["L125"], "listings_suggested": ["L125"], "reply_send_at": "2026-11-26T08:55:00+05:30"},
+
+  {"_why": "Free-text email: phone, budget, BHK, locality all from the body; 20:30 is still inside the window", "_by": "claude draft",
+   "lead_id": "D:m1", "name": "Vivek Chauhan", "phone_e164": "+919876500122", "email": "vivek.chauhan@example.org",
+   "budget_min_inr": 8000000, "budget_max_inr": 8000000, "bhk": [2], "localities": ["Wakad"],
+   "assigned_agent_id": "A03", "listings_suggested": ["L113"], "reply_send_at": "2026-11-24T20:35:00+05:30"},
+
+  {"_why": "Title/litigation question -> escalate; L131 does not exist; no locality -> no agent", "_by": "claude draft",
+   "lead_id": "D:m3", "escalate_to_human": true, "listings_mentioned": ["L131"], "assigned_agent_id": null, "reply_draft": null},
+
+  {"_why": "SEO spam -> review, no message, no locality so no agent", "_by": "claude draft",
+   "lead_id": "D:m4", "needs_review": true, "reply_draft": null, "assigned_agent_id": null},
+
+  {"_why": "Hinglish; A01 on leave on 26 Nov -> A04; no phone given, email only", "_by": "devam",
+   "lead_id": "D:m5", "phone_e164": null, "budget_min_inr": 7000000, "budget_max_inr": 8000000, "bhk": [2],
+   "localities": ["Kothrud"], "assigned_agent_id": "A04", "listings_suggested": ["L108", "L109"],
+   "reply_send_at": "2026-11-26T08:20:00+05:30"},
+
+  {"_why": "Same email as NF-1001 -> duplicate, same agent A01 even though on leave, flagged (assumption Q2)", "_by": "claude draft",
+   "lead_id": "D:m6", "duplicate_of": "A:NF-1001", "assigned_agent_id": "A01", "needs_review": true, "reply_draft": null}
+]
