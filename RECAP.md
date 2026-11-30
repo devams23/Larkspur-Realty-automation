@@ -1,7 +1,5 @@
-# Recap
-
-1. Built a rules-only Python pipeline: 4 messy sources → 30 clean leads → routed, flagged, drafted and scheduled in `results/leads.json`. No API key.
-2. Decided *whether* a bot may reply before choosing listings. That one ordering handles every trap (stop, escalation, duplicate, broker, conflict).
-3. New layouts need no code: format is sniffed, headers map via config synonyms, unknown columns are kept and reported.
-4. Measured: 145/145 hand-written checks, 58 tests, idempotent runs, $0 per 1,000 leads (≈$0.14 with an optional model).
-5. Main gap: intent worded without known keywords is missed. Next step is an optional model that may only *add* flags, behind the existing reply checker.
+Hi Anand, thank you for your time today.
+You told us leads come in from four places in four formats, two coordinators copy them in by hand, and "some days nobody gets to it until the next morning", which you think costs you site visits.
+The first version reads every source, cleans each lead, assigns the agent by your rules, and drafts a first reply that only offers available flats at your listed prices. Stop requests, loan or legal questions and anything unclear go to a person, and every reason is written down.
+It does not send messages itself, replace your CRM, or handle the conversation after the first reply.
+Next step: the coordinators note their copying time for one week, and on Monday 7 December 2026 we review those numbers and the first drafts together. Our delivery lead confirms price and timeline in writing by Wednesday 9 December.
