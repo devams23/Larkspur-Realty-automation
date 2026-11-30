@@ -16,8 +16,8 @@ docker compose up --build          # runs the pipeline, then the scorer
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt        # Windows: .venv\Scripts\pip
 .venv/bin/python -m leaddesk                     # writes results/leads.json + results/run_log.json
-.venv/bin/python eval/score.py                   # 145/145 checks across 24 expected leads
-.venv/bin/python -m pytest                       # 58 tests
+.venv/bin/python eval/score.py                   # 145/145 expected checks + house rules on all 30 leads
+.venv/bin/python -m pytest                       # 75 tests
 ```
 
 Options: `python -m leaddesk --input other_pack --output other_results --config my.yaml`.

@@ -14,6 +14,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import rules_check
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -60,7 +62,8 @@ def main():
     if by_field:
         print("\nfailures by field:", dict(by_field))
     print(f"\n{passed}/{total} checks passed across {n_leads} expected leads")
-    return 0 if passed == total else 1
+    rules_ok = rules_check.report(results_path, ROOT / "pack")
+    return 0 if passed == total and rules_ok else 1
 
 
 if __name__ == "__main__":
