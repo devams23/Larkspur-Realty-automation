@@ -1,8 +1,8 @@
 # Decisions and assumptions
 
-Where the rules were unclear, this is what I chose and why. Questions 1–6 were also sent to Agent Space; if they answer differently, I change the code and note it here.
+Where the rules were unclear, this is the assumption I took and why. Each one is a single place in the code or config, so it is easy to change.
 
-## Asked (building on the default until answered)
+## Assumptions on unclear rules
 1. **Agent cap:** duplicates do not count towards the 5-per-run limit (they are not *new* leads). Review and escalation leads do count, because they are routed.
 2. **Duplicate whose agent is on leave:** keep the original agent (the rule says "same agent"), and flag `needs_review` so someone notices.
 3. **Impossible date:** `received_at` is empty, and the lead is replayed after all dated leads, routed and counted.

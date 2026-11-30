@@ -100,6 +100,9 @@ Not built today. The hooks are the "flags only add" design and the drafter/check
 | A new locality spelling | Not matched, so no agent, so no reply. Add it to `localities:` in config. |
 | Two people with the same first name sharing one phone | Treated as one person. Rare, accepted. |
 | Every agent for a locality is capped or on leave | Review: "no agent free". |
+| An escalation that names no locality (m2, m3) | Escalated, but no agent is assigned. A coordinator must pick it up from the escalation list. |
+| Running again on only *new* files | Nothing is remembered between runs. Each run reads only what is in `pack/`, so new leads are not matched against earlier runs' leads, the 5-lead cap restarts, and messages already sent are not known. Re-running the same files is safe (same output). A small store of past leads is the next step before daily use. |
+| A run that stops halfway | `results/` is written to a temp file and swapped in at the end, so you get the old file or the new one, never half of one. |
 
 ## Repo map
 
