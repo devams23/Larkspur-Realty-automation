@@ -5,3 +5,4 @@ __pycache__/
 results/run_log.jsonl.tmp
 .claude/
 .venv/
+leaddesk.txt
