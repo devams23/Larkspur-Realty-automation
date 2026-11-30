@@ -7,6 +7,7 @@ Two kinds of "why":
 Nothing here guesses a phone, an email, a budget or a date.
 """
 import email.utils
+import logging
 import re
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
@@ -26,11 +27,17 @@ _PHONE_IN_TEXT = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?0?[6-9]\d{3,4}[\s-]?\d{5,6}
 _EMAIL_OK = re.compile(r"^[^@\s]+@[^@\s]+\.[a-z]{2,}$")
 _EMAIL_IN_TEXT = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 
+log = logging.getLogger(__name__)
+
 
 # ---------------------------------------------------------------- single values
 
 def clean_phone(value):
-    """Return (+91XXXXXXXXXX or None, problem or None)."""
+    """Clean a phone number to +91 and ten digits.
+
+    Takes: the raw phone, e.g. "098765 00111" or "+91-9876500119".
+    Returns: ("+91XXXXXXXXXX" or None, problem or None). Never guesses missing digits.
+    """
     text = str(value or "").strip()
     if not text:
         return None, None
@@ -45,6 +52,11 @@ def clean_phone(value):
 
 
 def clean_email(value):
+    """Lower-case an email and check it looks usable.
+
+    Takes: the raw email.
+    Returns: (email or None, problem or None). "karan.bhatia@example" -> (None, "... not usable").
+    """
     text = str(value or "").strip().lower()
     if not text:
         return None, None
@@ -54,6 +66,11 @@ def clean_email(value):
 
 
 def clean_name(value, titles):
+    """Tidy spaces and drop a leading title.
+
+    Takes: the raw name and the titles to drop (Mr, Mrs, Ms, Dr ...).
+    Returns: the name, or None if empty. "Mr. Sanjay Kulkarni" -> "Sanjay Kulkarni".
+    """
     text = re.sub(r"\s+", " ", str(value or "")).strip()
     pattern = r"^(?:%s)\.?\s+" % "|".join(map(re.escape, titles))
     text = re.sub(pattern, "", text, flags=re.I).strip()
@@ -61,6 +78,11 @@ def clean_name(value, titles):
 
 
 def _rupees(number, unit):
+    """Turn a number and a unit into whole rupees.
+
+    Takes: a number as text and a unit ("cr", "lakh", "L", ...).
+    Returns: rupees as an int, or None if there is no unit (we do not guess one).
+    """
     amount = Decimal(number)
     unit = (unit or "").lower()
     if unit.startswith("cr"):
@@ -73,7 +95,12 @@ def _rupees(number, unit):
 
 
 def parse_budget_text(text):
-    """Free-text budget -> (min, max, found). found=False means no budget was stated."""
+    """Read a budget written in words.
+
+    Takes: text such as "₹ 80L - 1.2Cr", "around 80 lakhs", "up to 1.1 crore".
+    Returns: (min rupees, max rupees, found). "Up to X" gives only a max.
+             found=False means no budget was stated.
+    """
     text = str(text or "").replace("₹", " ").replace(",", "")
     rng = _RANGE.search(text)
     if rng:
@@ -92,7 +119,11 @@ def parse_budget_text(text):
 
 
 def parse_lakh_column(value, crore_below):
-    """NestFinder style: '85', '60-75', '1.1' (a crore typed in a lakh column)."""
+    """Read a budget from a column that is meant to be in lakh (NestFinder style).
+
+    Takes: '85', '60-75' or '1.1', and the threshold below which a number is really crore.
+    Returns: (min rupees, max rupees, found). '1.1' -> 1.1 crore = 11,000,000.
+    """
     text = str(value or "").strip()
     if not text:
         return None, None, False
@@ -106,6 +137,11 @@ def parse_lakh_column(value, crore_below):
 
 
 def clean_bhk(value):
+    """Turn BHK input into a list of whole numbers.
+
+    Takes: a list, a number, or text like "2BHK" or "2, 3".
+    Returns: e.g. [2, 3], without repeats. Empty list if none given.
+    """
     if value in (None, ""):
         return []
     items = value if isinstance(value, list) else re.findall(r"\d+", str(value))
@@ -118,7 +154,11 @@ def clean_bhk(value):
 
 
 def find_localities(text, alias_table):
-    """Canonical locality names in the order they appear in the text."""
+    """Find the localities we cover in a piece of text.
+
+    Takes: the text and the (alias, canonical name) table, longest alias first.
+    Returns: canonical names in the order they appear. "Karve Nagar" -> ["Kothrud"].
+    """
     text = str(text or "")
     hits = []
     for alias, canonical in alias_table:
@@ -134,13 +174,23 @@ def find_localities(text, alias_table):
 
 
 def alias_table(localities_config):
+    """Build the (alias, canonical name) table from the `localities:` config.
+
+    Takes: {canonical name: [aliases]}.
+    Returns: a list of pairs, longest alias first, so "Kothrud / Karve Nagar" wins over "Kothrud".
+    """
     pairs = [(name, name) for name in localities_config]
     pairs += [(alias, name) for name, aliases in localities_config.items() for alias in aliases]
     return sorted(pairs, key=lambda p: -len(p[0]))     # longest first
 
 
 def parse_received(fields, date_format, tz):
-    """Return (aware datetime or None, problem or None)."""
+    """Read when the lead arrived, from whichever date fields the source has.
+
+    Takes: the lead's fields (epoch seconds, ISO text, date + time, or an email Date header),
+           the source's date format if any, and the timezone.
+    Returns: (datetime in IST or None, problem or None). 31/02 is a problem, never a guess.
+    """
     if fields.get("received_epoch") not in (None, ""):
         try:
             return datetime.fromtimestamp(int(fields["received_epoch"]), tz), None
@@ -176,6 +226,7 @@ def parse_received(fields, date_format, tz):
 
 
 def make_tz(offset):
+    """Turn "+05:30" into a timezone object."""
     sign = -1 if offset.startswith("-") else 1
     hours, minutes = offset.lstrip("+-").split(":")
     return timezone(sign * timedelta(hours=int(hours), minutes=int(minutes)))
@@ -184,6 +235,12 @@ def make_tz(offset):
 # ---------------------------------------------------------------- one whole lead
 
 def normalize(raw, config, source_cfg=None):
+    """Clean one raw lead into the output schema.
+
+    Takes: a RawLead from readers.py, the config, and the source's settings.
+    Returns: a lead dict. Anything that cannot be trusted goes in review_reasons (no message
+             will go out); anything missing but harmless goes in data_notes.
+    """
     f = raw.fields
     tz = make_tz(config["timezone_offset"])
     reasons, notes = [], []
@@ -247,6 +304,11 @@ def normalize(raw, config, source_cfg=None):
 
     if raw.unmapped:
         notes.append("columns not understood: " + ", ".join(raw.unmapped))
+
+    log.debug("  %s cleaned: phone=%s email=%s budget=%s-%s bhk=%s localities=%s received=%s%s",
+              raw.lead_id, phone, mail, lo, hi, bhk, localities,
+              received.isoformat() if received else None,
+              f" | review: {'; '.join(reasons)}" if reasons else "")
 
     return {
         "lead_id": raw.lead_id,

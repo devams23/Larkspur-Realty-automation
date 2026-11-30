@@ -21,6 +21,11 @@ python -m venv .venv
 ```
 
 Options: `python -m leaddesk --input other_pack --output other_results --config my.yaml`.
+
+**What it is doing** is logged to the screen and to `results/run.log`: every step, every flag,
+duplicate and routing exception, and one line per lead saying what happened to it
+(`REPLY by A01 at ...`, `REVIEW (A03): ...`, `ESCALATE`, `OPT-OUT`, `DUPLICATE of ...`).
+`--log-level DEBUG` adds the per-lead detail: each cleaned value and every agent assignment.
 Running twice on the same input gives byte-identical files (there is a test for this).
 
 ## Adding a new source

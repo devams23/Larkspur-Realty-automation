@@ -9,6 +9,12 @@ _LISTING_ID = re.compile(r"\bL\d{3}\b")
 
 
 def fits(listing, lead):
+    """May we suggest this listing to this lead?
+
+    Takes: one listing and one lead.
+    Returns: True only if it is available, in a locality the lead asked for, has a BHK they
+             asked for (any if none given), and is at or under their top budget (any if none).
+    """
     if listing["status"] != "available":
         return False
     if listing["locality"] not in lead["localities"]:
@@ -20,7 +26,13 @@ def fits(listing, lead):
 
 
 def pick_listings(lead, ref, max_listings):
-    """The listing they asked about first (if it fits), then their locality order, then cheapest."""
+    """Choose which listings to put in the reply.
+
+    Takes: the lead, the reference sheets and the most listings allowed (3).
+    Returns: (chosen, unavailable). chosen: the listing they asked about first (if it fits),
+             then their locality order, then cheapest. unavailable: listings they asked about
+             that are sold or on hold, to be called "not available at the moment".
+    """
     listings = ref["listings"]
     asked = [listings[i] for i in lead["listings_mentioned"] if i in listings]
     rest = sorted((l for l in listings.values() if l not in asked),
@@ -33,15 +45,23 @@ def pick_listings(lead, ref, max_listings):
 
 
 def _price(listing):
+    """The price exactly as the sheet writes it: "₹84 lakh"."""
     return f"₹{listing['price_lakh']} lakh"
 
 
 def _line(listing):
+    """One listing as a reply line, using only facts from the sheet."""
     return (f"- {listing['listing_id']}: {listing['bhk']} BHK in {listing['locality']}, "
             f"{listing['carpet_sqft']} sq ft, {_price(listing)}, possession {listing['possession']}")
 
 
 def draft_reply(lead, agent, chosen, unavailable, company):
+    """Write the first reply from a fixed template.
+
+    Takes: the lead, its agent, the chosen and unavailable listings, and the company name.
+    Returns: the draft text. Greets by first name, asks for a missing budget or BHK once,
+             signs with the agent's first name. It is not trusted until check_reply passes it.
+    """
     first = (lead["name"] or "").split()[0] if lead["name"] else None
     lines = [f"Hi {first}," if first else "Hello,", "",
              f"Thank you for your enquiry with {company}."]
@@ -61,7 +81,12 @@ def draft_reply(lead, agent, chosen, unavailable, company):
 
 
 def check_reply(text, lead, agent, chosen, unavailable, config, ref):
-    """Returns a list of problems. Empty means the draft may go out."""
+    """Re-read a finished draft against the house rules, separately from the code that wrote it.
+
+    Takes: the draft text and everything it was built from.
+    Returns: a list of problems (banned phrase, a listing not picked or not fitting, a price not
+             as on the sheet, wrong signature, budget not asked). Empty means it may go out.
+    """
     problems = []
     low = text.lower()
     for phrase in config["banned_phrases"]:
